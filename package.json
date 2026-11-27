@@ -1,0 +1,13 @@
+{
+  "name": "macaron-la-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini server for Macaron La: chat with tools, real files, images, surge publishing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

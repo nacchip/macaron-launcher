@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: macaron-la-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: IMAGE_KEY
+        sync: false
+      - key: IMAGE_API
+        value: https://api.openai.com/v1/images/generations
+      - key: IMAGE_MODEL
+        value: gpt-image-1
+      - key: SURGE_LOGIN
+        sync: false
+      - key: SURGE_TOKEN
+        sync: false
+      - key: ALLOW_SHELL
+        value: "0"
